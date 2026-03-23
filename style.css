@@ -1,0 +1,351 @@
+body {
+    min-width: 320px;
+    margin: 0.5rem;
+}
+
+.page-header__title {
+    font-family: Roboto, sans-serif;
+    font-size: 2rem;
+    text-align: center;
+}
+
+.product-catalog {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    justify-content: center;
+    margin: 1rem auto 1rem auto;
+    width: clamp(300px, 90%, 1200px);
+}
+
+.product-catalog-item {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    background-color: lightgrey;
+    height: 350px;
+    position: relative;
+    max-width: none;
+}
+
+.product-catalog-item--translucent {
+    opacity: 0.5;
+}
+
+.product-catalog-item--hidden {
+    display: none;
+}
+
+.product-catalog-item__content {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    background-color: white;
+    height: 100%;
+    max-height: 350px;
+    transition: all 0.3s ease;
+}
+
+.product-catalog-item__image {
+    margin: 0.25rem 1rem 0.5rem 1rem;
+    max-width: 100%;
+    max-height: 250px;
+    object-fit: contain;
+    flex-grow: 0;
+    flex-shrink: 1;
+    transition: all 0.3s ease;
+}
+
+.product-catalog-item__category {
+    margin: 0.5rem 0 0;
+    font-family: Roboto, sans-serif;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: darkgray;
+}
+
+.product-catalog-item__name {
+    margin: 0.25rem;
+    font-family: Roboto, sans-serif;
+    font-size: 1rem;
+    font-weight: normal;
+    max-width: 80%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.product-catalog-item__prices-row {
+    margin-bottom: 0.5rem;
+}
+
+.product-catalog-item__price {
+    font-family: Roboto, serif;
+    font-size: 1rem;
+}
+
+.product-catalog-item__price--actual {
+    color: red;
+    margin-right: 0.25rem;
+}
+
+.product-catalog-item__price--old {
+    text-decoration: line-through;
+    margin-left: 0.25rem;
+}
+
+.product-catalog-item__btn-add-to-cart {
+    display: none;
+    border: none;
+    background-color: cornflowerblue;
+    color: white;
+    font-weight: bold;
+    font-family: Roboto, sans-serif;
+    width: 90%;
+    align-self: center;
+    flex-shrink: 0;
+    transition: all 0.5s ease;
+}
+
+.product-catalog-item__btn-add-to-cart:active {
+    transform: scale(0.85);
+}
+
+.product-catalog-item__new-badge {
+    align-self: flex-start;
+    margin: 0.25rem 0 0 0.5rem;
+    padding: 0.125rem;
+    font-family: Roboto, sans-serif;
+    font-size: 0.75rem;
+    color: white;
+    background-color: cornflowerblue;
+}
+
+.product-catalog-item__filter-badges-container {
+    display: none;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.product-catalog-item__filter-badge {
+    font-size: 1rem;
+    background-color: lightgrey;
+    padding: 0.5rem;
+    width: 1.5rem;
+    height: 1.5rem;
+    border-radius: 50%;
+    text-align: center;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.2s ease;
+}
+
+.product-catalog-item__filter-badge:active {
+    transform: scale(0.9);
+}
+
+.product-catalog-item__filter-badge--active {
+    background-color: goldenrod;
+}
+
+.product-catalog-item__rating {
+    display: flex;
+    margin-top: 0.25rem;
+    position: relative;
+    font-size: 1rem;
+}
+
+.product-catalog-item__empty-stars {
+    display: flex;
+    color: gray;
+}
+
+.product-catalog-item__filled-stars {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    color: gold;
+    overflow: hidden;
+    width: 89%;
+}
+
+.product-catalog-item__empty-stars i,
+.product-catalog-item__filled-stars i {
+    flex-shrink: 0;
+}
+
+.product-filter-section {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.product-filter-section__button {
+    width: 120px;
+    height: 27px;
+    text-align: center;
+    border: none;
+    font-family: Roboto, sans-serif;
+    font-weight: bold;
+    background-color: gold;
+    color: black;
+    transition: all 0.5s ease;
+}
+
+.product-filter-section__button:active {
+    transform: scale(0.85);
+}
+
+
+.product-filter-section__button--active {
+    background-color: forestgreen;
+    color: white;
+}
+
+.product-filter-section__show-hidden-checkbox-container {
+    position: relative;
+    font-family: Roboto, serif;
+    font-weight: bold;
+    font-size: 0.9rem;
+    width: 120px;
+}
+
+.product-filter-section__checkbox-label-text {
+    padding: 0.25rem 0 0 0;
+}
+
+.product-filter-section__checkbox-input {
+    width: 25px;
+    height: 25px;
+    vertical-align: middle;
+    margin: 0 0 0.25rem 0;
+    opacity: 0;
+}
+
+.custom-checkbox {
+    border: 2px solid gray;
+    padding: 0.2rem 0.05rem;
+    position: absolute;
+    left: 0.07rem;
+    color: white;
+    transition: all 0.2s ease;
+}
+
+.custom-checkbox--active {
+    background-color: dodgerblue;
+    color: white;
+}
+
+.product-filter-section__checkbox-label:active .custom-checkbox--active {
+    background-color: mediumblue;
+}
+
+.product-filter-section__checkbox-label:active .custom-checkbox {
+    border: 2px solid dimgray;
+}
+
+@media (min-width: 450px) {
+    .product-catalog {
+        grid-template-columns: repeat(auto-fit, minmax(180px, 200px));
+        gap: 2rem;
+    }
+
+    .product-catalog-item__image {
+        max-height: 200px;
+    }
+}
+
+@media (hover: hover) {
+    .product-catalog-item:hover .product-catalog-item__btn-add-to-cart {
+        display: block;
+        height: 30px;
+        margin: 0.75rem 0 0.75rem 0;
+    }
+
+    .product-catalog-item:hover .product-catalog-item__content {
+        height: calc(100% - 40px);
+    }
+
+    .product-catalog-item:hover .product-catalog-item__image {
+        max-height: 170px;
+    }
+
+    .product-catalog-item:hover {
+        box-shadow: rgba(0, 0, 0, 0.35) 0 5px 15px;
+    }
+
+    .product-catalog-item__btn-add-to-cart:hover {
+        background-color: dodgerblue;
+        cursor: pointer;
+    }
+
+    .product-catalog-item:hover .product-catalog-item__new-badge {
+        opacity: 0;
+    }
+
+    .product-catalog-item:hover .product-catalog-item__filter-badges-container {
+        display: flex;
+        position: absolute;
+        top: 1.5rem;
+        right: 1.75rem;
+    }
+
+    .product-catalog-item__filter-badge:hover {
+        background-color: slategray;
+        cursor: pointer;
+    }
+
+    .product-catalog-item__filter-badge--active:hover {
+        background-color: darkgoldenrod;
+        cursor: pointer;
+    }
+
+    .product-filter-section__button:hover {
+        background-color: goldenrod;
+        cursor: pointer;
+    }
+
+    .product-filter-section__button--active:hover {
+        background-color: darkgreen;
+        cursor: pointer;
+    }
+
+    .custom-checkbox--active:hover {
+        background-color: darkblue;
+    }
+
+    .custom-checkbox:hover {
+        border: 2px solid darkgray;
+    }
+}
+
+@media (pointer: coarse) {
+    .product-catalog-item {
+        height: auto;
+        padding-bottom: 1rem;
+    }
+
+    .product-catalog-item__content {
+        max-height: none;
+        height: auto;
+    }
+
+    .product-catalog-item__btn-add-to-cart {
+        display: block;
+        height: 35px;
+        margin: 0.75rem 0 0 0;
+        width: 100%;
+    }
+
+    .product-catalog-item__filter-badges-container {
+        display: flex;
+        position: absolute;
+        top: 1.25rem;
+        right: 1.5rem;
+        gap: 0.25rem;
+    }
+}

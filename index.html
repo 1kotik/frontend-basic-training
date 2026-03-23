@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link href="https://fonts.cdnfonts.com/css/roboto" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Catalog</title>
+</head>
+<body>
+<header class="page-header">
+    <h1 class="page-header__title">Catalog</h1>
+</header>
+<main>
+    <div class="product-filter-section">
+        <button class="product-filter-section__button product-filter-section__button--active" data-type="all">ALL</button>
+        <button class="product-filter-section__button" data-type="favourite">FAVOURITE</button>
+        <button class="product-filter-section__button" data-type="comparison">COMPARISON</button>
+        <div class="product-filter-section__show-hidden-checkbox-container">
+            <input id="show-hidden-checkbox" type="checkbox" class="product-filter-section__checkbox-input" checked>
+            <label for="show-hidden-checkbox" class="product-filter-section__checkbox-label">
+                <i id="custom-show-hidden-checkbox" class="fa-solid fa-check custom-checkbox custom-checkbox--active"></i>
+                <span class="product-filter-section__checkbox-label-text">Show hidden</span>
+            </label>
+        </div>
+    </div>
+    <article class="product-catalog">
+        <section id="product-1" class="product-catalog-item">
+            <div class="product-catalog-item__filter-badges-container">
+                <div class="product-catalog-item__filter-badge" data-type="hidden">
+                    <i class="fa-regular fa-eye"></i>
+                </div>
+                <div class="product-catalog-item__filter-badge" data-type="favourite">
+                    <i class="fa-regular fa-heart"></i>
+                </div>
+                <div class="product-catalog-item__filter-badge" data-type="comparison">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                </div>
+            </div>
+            <div class="product-catalog-item__content">
+                <b class="product-catalog-item__new-badge">New</b>
+                <img class="product-catalog-item__image" src="images/cover1.png" alt=""/>
+                <h3 class="product-catalog-item__category">BOOK</h3>
+                <div class="product-catalog-item__rating">
+                    <div class="product-catalog-item__empty-stars">
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                    </div>
+                    <div class="product-catalog-item__filled-stars">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+
+                    </div>
+                </div>
+                <h3 class="product-catalog-item__name">longlonglonglong longlonglong</h3>
+                <div class="product-catalog-item__prices-row">
+                    <span class="product-catalog-item__price product-catalog-item__price--actual">$20</span>
+                    <span class="product-catalog-item__price product-catalog-item__price--old">$30</span>
+                </div>
+            </div>
+            <button class="product-catalog-item__btn-add-to-cart">
+                <i class="fa-solid fa-cart-arrow-down"></i>
+                ADD TO CART
+            </button>
+        </section>
+        <section id="product-2" class="product-catalog-item">
+            <div class="product-catalog-item__filter-badges-container">
+                <div class="product-catalog-item__filter-badge" data-type="hidden">
+                    <i class="fa-regular fa-eye"></i>
+                </div>
+                <div class="product-catalog-item__filter-badge" data-type="favourite">
+                    <i class="fa-regular fa-heart"></i>
+                </div>
+                <div class="product-catalog-item__filter-badge" data-type="comparison">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                </div>
+            </div>
+            <div class="product-catalog-item__content">
+                <b class="product-catalog-item__new-badge">New</b>
+                <img class="product-catalog-item__image" src="images/cover2.jpg" alt=""/>
+                <h3 class="product-catalog-item__category">BOOK</h3>
+                <div class="product-catalog-item__rating">
+                    <div class="product-catalog-item__empty-stars">
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                    </div>
+                    <div class="product-catalog-item__filled-stars">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+
+                    </div>
+                </div>
+                <h3 class="product-catalog-item__name">longlonglonglong longlonglong</h3>
+                <div class="product-catalog-item__prices-row">
+                    <span class="product-catalog-item__price product-catalog-item__price--actual">$20</span>
+                    <span class="product-catalog-item__price product-catalog-item__price--old">$30</span>
+                </div>
+            </div>
+            <button class="product-catalog-item__btn-add-to-cart">
+                <i class="fa-solid fa-cart-arrow-down"></i>
+                ADD TO CART
+            </button>
+        </section>
+        <section id="product-3" class="product-catalog-item">
+            <div class="product-catalog-item__filter-badges-container">
+                <div class="product-catalog-item__filter-badge" data-type="hidden">
+                    <i class="fa-regular fa-eye"></i>
+                </div>
+                <div class="product-catalog-item__filter-badge" data-type="favourite">
+                    <i class="fa-regular fa-heart"></i>
+                </div>
+                <div class="product-catalog-item__filter-badge" data-type="comparison">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                </div>
+            </div>
+            <div class="product-catalog-item__content">
+                <b class="product-catalog-item__new-badge">New</b>
+                <img class="product-catalog-item__image" src="images/cover3.jpg" alt=""/>
+                <h3 class="product-catalog-item__category">BOOK</h3>
+                <div class="product-catalog-item__rating">
+                    <div class="product-catalog-item__empty-stars">
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                    </div>
+                    <div class="product-catalog-item__filled-stars">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+
+                    </div>
+                </div>
+                <h3 class="product-catalog-item__name">longlonglonglong longlonglong</h3>
+                <div class="product-catalog-item__prices-row">
+                    <span class="product-catalog-item__price product-catalog-item__price--actual">$20</span>
+                    <span class="product-catalog-item__price product-catalog-item__price--old">$30</span>
+                </div>
+            </div>
+            <button class="product-catalog-item__btn-add-to-cart">
+                <i class="fa-solid fa-cart-arrow-down"></i>
+                ADD TO CART
+            </button>
+        </section>
+        <section id="product-4" class="product-catalog-item">
+            <div class="product-catalog-item__filter-badges-container">
+                <div class="product-catalog-item__filter-badge" data-type="hidden">
+                    <i class="fa-regular fa-eye"></i>
+                </div>
+                <div class="product-catalog-item__filter-badge" data-type="favourite">
+                    <i class="fa-regular fa-heart"></i>
+                </div>
+                <div class="product-catalog-item__filter-badge" data-type="comparison">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                </div>
+            </div>
+            <div class="product-catalog-item__content">
+                <b class="product-catalog-item__new-badge">New</b>
+                <img class="product-catalog-item__image" src="images/cover4.jpg" alt=""/>
+                <h3 class="product-catalog-item__category">BOOK</h3>
+                <div class="product-catalog-item__rating">
+                    <div class="product-catalog-item__empty-stars">
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                    </div>
+                    <div class="product-catalog-item__filled-stars">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+
+                    </div>
+                </div>
+                <h3 class="product-catalog-item__name">longlonglonglong longlonglong</h3>
+                <div class="product-catalog-item__prices-row">
+                    <span class="product-catalog-item__price product-catalog-item__price--actual">$20</span>
+                    <span class="product-catalog-item__price product-catalog-item__price--old">$30</span>
+                </div>
+            </div>
+            <button class="product-catalog-item__btn-add-to-cart">
+                <i class="fa-solid fa-cart-arrow-down"></i>
+                ADD TO CART
+            </button>
+        </section>
+        <section id="product-5" class="product-catalog-item">
+            <div class="product-catalog-item__filter-badges-container">
+                <div class="product-catalog-item__filter-badge" data-type="hidden">
+                    <i class="fa-regular fa-eye"></i>
+                </div>
+                <div class="product-catalog-item__filter-badge" data-type="favourite">
+                    <i class="fa-regular fa-heart"></i>
+                </div>
+                <div class="product-catalog-item__filter-badge" data-type="comparison">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                </div>
+            </div>
+            <div class="product-catalog-item__content">
+                <b class="product-catalog-item__new-badge">New</b>
+                <img class="product-catalog-item__image" src="images/cover5.jpg" alt=""/>
+                <h3 class="product-catalog-item__category">BOOK</h3>
+                <div class="product-catalog-item__rating">
+                    <div class="product-catalog-item__empty-stars">
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                    </div>
+                    <div class="product-catalog-item__filled-stars">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+
+                    </div>
+                </div>
+                <h3 class="product-catalog-item__name">longlonglonglong longlonglong</h3>
+                <div class="product-catalog-item__prices-row">
+                    <span class="product-catalog-item__price product-catalog-item__price--actual">$20</span>
+                    <span class="product-catalog-item__price product-catalog-item__price--old">$30</span>
+                </div>
+            </div>
+            <button class="product-catalog-item__btn-add-to-cart">
+                <i class="fa-solid fa-cart-arrow-down"></i>
+                ADD TO CART
+            </button>
+        </section>
+        <section id="product-6" class="product-catalog-item">
+            <div class="product-catalog-item__filter-badges-container">
+                <div class="product-catalog-item__filter-badge" data-type="hidden">
+                    <i class="fa-regular fa-eye"></i>
+                </div>
+                <div class="product-catalog-item__filter-badge" data-type="favourite">
+                    <i class="fa-regular fa-heart"></i>
+                </div>
+                <div class="product-catalog-item__filter-badge" data-type="comparison">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                </div>
+            </div>
+            <div class="product-catalog-item__content">
+                <b class="product-catalog-item__new-badge">New</b>
+                <img class="product-catalog-item__image" src="images/cover6.jpg" alt=""/>
+                <h3 class="product-catalog-item__category">BOOK</h3>
+                <div class="product-catalog-item__rating">
+                    <div class="product-catalog-item__empty-stars">
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                    </div>
+                    <div class="product-catalog-item__filled-stars">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+
+                    </div>
+                </div>
+                <h3 class="product-catalog-item__name">longlonglonglong longlonglong</h3>
+                <div class="product-catalog-item__prices-row">
+                    <span class="product-catalog-item__price product-catalog-item__price--actual">$20</span>
+                    <span class="product-catalog-item__price product-catalog-item__price--old">$30</span>
+                </div>
+            </div>
+            <button class="product-catalog-item__btn-add-to-cart">
+                <i class="fa-solid fa-cart-arrow-down"></i>
+                ADD TO CART
+            </button>
+        </section>
+        <section id="product-7" class="product-catalog-item">
+            <div class="product-catalog-item__filter-badges-container">
+                <div class="product-catalog-item__filter-badge" data-type="hidden">
+                    <i class="fa-regular fa-eye"></i>
+                </div>
+                <div class="product-catalog-item__filter-badge" data-type="favourite">
+                    <i class="fa-regular fa-heart"></i>
+                </div>
+                <div class="product-catalog-item__filter-badge" data-type="comparison">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                </div>
+            </div>
+            <div class="product-catalog-item__content">
+                <b class="product-catalog-item__new-badge">New</b>
+                <img class="product-catalog-item__image" src="images/cover7.jpg" alt=""/>
+                <h3 class="product-catalog-item__category">BOOK</h3>
+                <div class="product-catalog-item__rating">
+                    <div class="product-catalog-item__empty-stars">
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                    </div>
+                    <div class="product-catalog-item__filled-stars">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+
+                    </div>
+                </div>
+                <h3 class="product-catalog-item__name">longlonglonglong longlonglong</h3>
+                <div class="product-catalog-item__prices-row">
+                    <span class="product-catalog-item__price product-catalog-item__price--actual">$20</span>
+                    <span class="product-catalog-item__price product-catalog-item__price--old">$30</span>
+                </div>
+            </div>
+            <button class="product-catalog-item__btn-add-to-cart">
+                <i class="fa-solid fa-cart-arrow-down"></i>
+                ADD TO CART
+            </button>
+        </section>
+        <section id="product-8" class="product-catalog-item">
+            <div class="product-catalog-item__filter-badges-container">
+                <div class="product-catalog-item__filter-badge" data-type="hidden">
+                    <i class="fa-regular fa-eye"></i>
+                </div>
+                <div class="product-catalog-item__filter-badge" data-type="favourite">
+                    <i class="fa-regular fa-heart"></i>
+                </div>
+                <div class="product-catalog-item__filter-badge" data-type="comparison">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                </div>
+            </div>
+            <div class="product-catalog-item__content">
+                <b class="product-catalog-item__new-badge">New</b>
+                <img class="product-catalog-item__image" src="images/cover8.jpg" alt=""/>
+                <h3 class="product-catalog-item__category">BOOK</h3>
+                <div class="product-catalog-item__rating">
+                    <div class="product-catalog-item__empty-stars">
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                    </div>
+                    <div class="product-catalog-item__filled-stars">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+
+                    </div>
+                </div>
+                <h3 class="product-catalog-item__name">longlonglonglong longlonglong</h3>
+                <div class="product-catalog-item__prices-row">
+                    <span class="product-catalog-item__price product-catalog-item__price--actual">$20</span>
+                    <span class="product-catalog-item__price product-catalog-item__price--old">$30</span>
+                </div>
+            </div>
+            <button class="product-catalog-item__btn-add-to-cart">
+                <i class="fa-solid fa-cart-arrow-down"></i>
+                ADD TO CART
+            </button>
+        </section>
+        <section id="product-9" class="product-catalog-item">
+            <div class="product-catalog-item__filter-badges-container">
+                <div class="product-catalog-item__filter-badge" data-type="hidden">
+                    <i class="fa-regular fa-eye"></i>
+                </div>
+                <div class="product-catalog-item__filter-badge" data-type="favourite">
+                    <i class="fa-regular fa-heart"></i>
+                </div>
+                <div class="product-catalog-item__filter-badge" data-type="comparison">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                </div>
+            </div>
+            <div class="product-catalog-item__content">
+                <b class="product-catalog-item__new-badge">New</b>
+                <img class="product-catalog-item__image" src="images/cover9.jpg" alt=""/>
+                <h3 class="product-catalog-item__category">BOOK</h3>
+                <div class="product-catalog-item__rating">
+                    <div class="product-catalog-item__empty-stars">
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                    </div>
+                    <div class="product-catalog-item__filled-stars">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+
+                    </div>
+                </div>
+                <h3 class="product-catalog-item__name">longlonglonglong longlonglong</h3>
+                <div class="product-catalog-item__prices-row">
+                    <span class="product-catalog-item__price product-catalog-item__price--actual">$20</span>
+                    <span class="product-catalog-item__price product-catalog-item__price--old">$30</span>
+                </div>
+            </div>
+            <button class="product-catalog-item__btn-add-to-cart">
+                <i class="fa-solid fa-cart-arrow-down"></i>
+                ADD TO CART
+            </button>
+        </section>
+        <section id="product-10" class="product-catalog-item">
+            <div class="product-catalog-item__filter-badges-container">
+                <div class="product-catalog-item__filter-badge" data-type="hidden">
+                    <i class="fa-regular fa-eye"></i>
+                </div>
+                <div class="product-catalog-item__filter-badge" data-type="favourite">
+                    <i class="fa-regular fa-heart"></i>
+                </div>
+                <div class="product-catalog-item__filter-badge" data-type="comparison">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                </div>
+            </div>
+            <div class="product-catalog-item__content">
+                <b class="product-catalog-item__new-badge">New</b>
+                <img class="product-catalog-item__image" src="images/cover10.jpg" alt=""/>
+                <h3 class="product-catalog-item__category">BOOK</h3>
+                <div class="product-catalog-item__rating">
+                    <div class="product-catalog-item__empty-stars">
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                    </div>
+                    <div class="product-catalog-item__filled-stars">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+
+                    </div>
+                </div>
+                <h3 class="product-catalog-item__name">longlonglonglong longlonglong</h3>
+                <div class="product-catalog-item__prices-row">
+                    <span class="product-catalog-item__price product-catalog-item__price--actual">$20</span>
+                    <span class="product-catalog-item__price product-catalog-item__price--old">$30</span>
+                </div>
+            </div>
+            <button class="product-catalog-item__btn-add-to-cart">
+                <i class="fa-solid fa-cart-arrow-down"></i>
+                ADD TO CART
+            </button>
+        </section>
+        <section id="product-11" class="product-catalog-item">
+            <div class="product-catalog-item__filter-badges-container">
+                <div class="product-catalog-item__filter-badge" data-type="hidden">
+                    <i class="fa-regular fa-eye"></i>
+                </div>
+                <div class="product-catalog-item__filter-badge" data-type="favourite">
+                    <i class="fa-regular fa-heart"></i>
+                </div>
+                <div class="product-catalog-item__filter-badge" data-type="comparison">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                </div>
+            </div>
+            <div class="product-catalog-item__content">
+                <b class="product-catalog-item__new-badge">New</b>
+                <img class="product-catalog-item__image" src="images/cover11.jpg" alt=""/>
+                <h3 class="product-catalog-item__category">BOOK</h3>
+                <div class="product-catalog-item__rating">
+                    <div class="product-catalog-item__empty-stars">
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                        <i class="ri-star-line"></i>
+                    </div>
+                    <div class="product-catalog-item__filled-stars">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+
+                    </div>
+                </div>
+                <h3 class="product-catalog-item__name">longlonglonglong longlonglong</h3>
+                <div class="product-catalog-item__prices-row">
+                    <span class="product-catalog-item__price product-catalog-item__price--actual">$20</span>
+                    <span class="product-catalog-item__price product-catalog-item__price--old">$30</span>
+                </div>
+            </div>
+            <button class="product-catalog-item__btn-add-to-cart">
+                <i class="fa-solid fa-cart-arrow-down"></i>
+                ADD TO CART
+            </button>
+        </section>
+    </article>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
