@@ -14,7 +14,7 @@ body {
     grid-template-columns: 1fr;
     gap: 1rem;
     justify-content: center;
-    margin: 1rem auto 1rem auto;
+    margin: 1rem auto;
     width: clamp(300px, 90%, 1200px);
 }
 
@@ -25,7 +25,6 @@ body {
     background-color: lightgrey;
     height: 350px;
     position: relative;
-    max-width: none;
 }
 
 .product-catalog-item--translucent {
@@ -106,6 +105,7 @@ body {
     align-self: center;
     flex-shrink: 0;
     transition: all 0.5s ease;
+    cursor: pointer;
 }
 
 .product-catalog-item__btn-add-to-cart:active {
@@ -120,6 +120,7 @@ body {
     font-size: 0.75rem;
     color: white;
     background-color: cornflowerblue;
+    font-weight: bold;
 }
 
 .product-catalog-item__filter-badges-container {
@@ -140,6 +141,7 @@ body {
     justify-content: center;
     align-items: center;
     transition: all 0.2s ease;
+    cursor: pointer;
 }
 
 .product-catalog-item__filter-badge:active {
@@ -169,7 +171,6 @@ body {
     display: flex;
     color: gold;
     overflow: hidden;
-    width: 89%;
 }
 
 .product-catalog-item__empty-stars i,
@@ -194,6 +195,7 @@ body {
     background-color: gold;
     color: black;
     transition: all 0.5s ease;
+    cursor: pointer;
 }
 
 .product-filter-section__button:active {
@@ -230,7 +232,7 @@ body {
     border: 2px solid gray;
     padding: 0.2rem 0.05rem;
     position: absolute;
-    left: 0.07rem;
+    left: 1px;
     color: white;
     transition: all 0.2s ease;
 }
@@ -280,7 +282,6 @@ body {
 
     .product-catalog-item__btn-add-to-cart:hover {
         background-color: dodgerblue;
-        cursor: pointer;
     }
 
     .product-catalog-item:hover .product-catalog-item__new-badge {
@@ -296,22 +297,18 @@ body {
 
     .product-catalog-item__filter-badge:hover {
         background-color: slategray;
-        cursor: pointer;
     }
 
     .product-catalog-item__filter-badge--active:hover {
         background-color: darkgoldenrod;
-        cursor: pointer;
     }
 
     .product-filter-section__button:hover {
         background-color: goldenrod;
-        cursor: pointer;
     }
 
     .product-filter-section__button--active:hover {
         background-color: darkgreen;
-        cursor: pointer;
     }
 
     .custom-checkbox--active:hover {

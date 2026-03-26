@@ -85,9 +85,12 @@ function handleFilterButtonClick(e) {
 
 function initializeBadgesStyle(productCatalogItem) {
     let filterBadges = productCatalogItem.querySelectorAll('[data-type]');
-    Array.from(filterBadges)
-        .filter(filterBadge => savedProducts[productCatalogItem.id][filterBadge.dataset.type])
-        .forEach(filterBadge => filterBadge.classList.add(filterBadgeActiveClassName));
+    filterBadges
+        .forEach(filterBadge => {
+            if (savedProducts[productCatalogItem.id][filterBadge.dataset.type]) {
+                filterBadge.classList.add(filterBadgeActiveClassName)
+            }
+        });
     if (savedProducts[productCatalogItem.id][HIDDEN]) {
         productCatalogItem.classList.add(translucentCatalogItemClassName);
     }
